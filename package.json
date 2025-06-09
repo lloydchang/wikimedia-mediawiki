@@ -14,7 +14,7 @@
 		"jest": "jest --config tests/jest/jest.config.js"
 	},
 	"devDependencies": {
-		"@apidevtools/swagger-parser": "^10.1.0",
+		"@apidevtools/swagger-parser": "^11.0.1",
 		"@babel/preset-env": "7.25.4",
 		"@pinia/testing": "0.0.12",
 		"@vue/test-utils": "2.4.6",
